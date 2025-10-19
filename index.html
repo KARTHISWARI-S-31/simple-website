@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature World - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h1 class="logo">Nature World</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Discover the Beauty of Nature</h2>
+        <p>Let's explore and protect our planet together 🌎</p>
+        <button onclick="showQuote()">Get Inspired</button>
+        <p id="quote" class="quote"></p>
+    </section>
+
+    <!-- Content Section -->
+    <section class="info-section">
+        <h2>Why Nature Matters</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Forest">
+                <h3>Forests</h3>
+                <p>Forests give us oxygen, shelter wildlife, and help maintain the climate balance.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1523978591478-c753949ff840" alt="Ocean">
+                <h3>Oceans</h3>
+                <p>Oceans cover 70% of Earth and support life, from corals to whales.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Mountains">
+                <h3>Mountains</h3>
+                <p>They inspire adventure, regulate climate, and provide water to millions.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Nature World | Made by Karthiswari 🌿</p>
+    </footer>
+
+    <script>
+        function showQuote() {
+            const quotes = [
+                "Look deep into nature, and then you will understand everything better. – Einstein",
+                "In every walk with nature, one receives far more than he seeks. – John Muir",
+                "The Earth has music for those who listen. – Shakespeare"
+            ];
+            let random = Math.floor(Math.random() * quotes.length);
+            document.getElementById("quote").textContent = quotes[random];
+        }
+    </script>
+
+</body>
+</html>
